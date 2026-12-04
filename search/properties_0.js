@@ -17,9 +17,14 @@ var searchData=
   ['a43_14',['A43',['../d6/d20/classGui_1_1PropertyEditor_1_1PropertyMatrixItem.html#ad3b59989dde16bc0854349994aa890d5',1,'Gui::PropertyEditor::PropertyMatrixItem']]],
   ['a44_15',['A44',['../d6/d20/classGui_1_1PropertyEditor_1_1PropertyMatrixItem.html#af8387aa6337fba34cfc1f2666c1e1a4b',1,'Gui::PropertyEditor::PropertyMatrixItem']]],
   ['acceptmode_16',['acceptMode',['../d3/de4/classGui_1_1FileChooser.html#af41d620136418c735267d5046d53af5f',1,'Gui::FileChooser']]],
-  ['allowchangecolor_17',['allowChangeColor',['../dc/d1c/classGui_1_1ColorButton.html#a560dbc65f136bbba2266d44a95f98dc5',1,'Gui::ColorButton']]],
-  ['allowtransparency_18',['allowTransparency',['../dc/d1c/classGui_1_1ColorButton.html#ac38cba60606120d66bfa518e3a646ad4',1,'Gui::ColorButton']]],
-  ['ambientcolor_19',['AmbientColor',['../da/d17/classGui_1_1PropertyEditor_1_1PropertyMaterialItem.html#afe65ff44c2269fad9c2aad0e38ac65ce',1,'Gui::PropertyEditor::PropertyMaterialItem::AmbientColor()'],['../d9/d3e/classGui_1_1PropertyEditor_1_1PropertyMaterialListItem.html#ab7847d2638bffc75bd5336464aa69006',1,'Gui::PropertyEditor::PropertyMaterialListItem::AmbientColor()']]],
-  ['angle_20',['Angle',['../dc/d4b/classGui_1_1PropertyEditor_1_1PropertyRotationItem.html#a85bf1202e959e0adb50d34861c4acd09',1,'Gui::PropertyEditor::PropertyRotationItem::Angle()'],['../d2/dbb/classGui_1_1PropertyEditor_1_1PropertyPlacementItem.html#a30fcefd57631a647d058ac03b60195d4',1,'Gui::PropertyEditor::PropertyPlacementItem::Angle()']]],
-  ['axis_21',['Axis',['../dc/d4b/classGui_1_1PropertyEditor_1_1PropertyRotationItem.html#a145eda158edcaafbfa2a31f7f78f1ad9',1,'Gui::PropertyEditor::PropertyRotationItem::Axis()'],['../d2/dbb/classGui_1_1PropertyEditor_1_1PropertyPlacementItem.html#a1e5d5d6dd770d04da68cf4127fab7f53',1,'Gui::PropertyEditor::PropertyPlacementItem::Axis()']]]
+  ['addiconspace_17',['addIconSpace',['../d6/d3e/classGui_1_1QuantitySpinBox.html#ad5816970a0cf285c92d415ef48f8a981',1,'Gui::QuantitySpinBox']]],
+  ['allowchangecolor_18',['allowChangeColor',['../dc/d1c/classGui_1_1ColorButton.html#a560dbc65f136bbba2266d44a95f98dc5',1,'Gui::ColorButton']]],
+  ['allowtransparency_19',['allowTransparency',['../dc/d1c/classGui_1_1ColorButton.html#ac38cba60606120d66bfa518e3a646ad4',1,'Gui::ColorButton']]],
+  ['ambientcolor_20',['AmbientColor',['../da/d17/classGui_1_1PropertyEditor_1_1PropertyMaterialItem.html#afe65ff44c2269fad9c2aad0e38ac65ce',1,'Gui::PropertyEditor::PropertyMaterialItem::AmbientColor'],['../d9/d3e/classGui_1_1PropertyEditor_1_1PropertyMaterialListItem.html#ab7847d2638bffc75bd5336464aa69006',1,'Gui::PropertyEditor::PropertyMaterialListItem::AmbientColor']]],
+  ['angle_21',['Angle',['../dc/d4b/classGui_1_1PropertyEditor_1_1PropertyRotationItem.html#a85bf1202e959e0adb50d34861c4acd09',1,'Gui::PropertyEditor::PropertyRotationItem::Angle'],['../d2/dbb/classGui_1_1PropertyEditor_1_1PropertyPlacementItem.html#a30fcefd57631a647d058ac03b60195d4',1,'Gui::PropertyEditor::PropertyPlacementItem::Angle']]],
+  ['angle_22',['angle',['../d7/dbb/classTechDrawGui_1_1CompassWidget.html#ae76dbe5dad485d3d5c1a197102a9d64f',1,'TechDrawGui::CompassWidget']]],
+  ['animation_23',['animation',['../d3/dfe/classGui_1_1OverlayTabWidget.html#aac274d0a1f89152cf124d22e5131f638',1,'Gui::OverlayTabWidget']]],
+  ['autoadjustwidth_24',['autoAdjustWidth',['../d6/d3e/classGui_1_1QuantitySpinBox.html#a94deeef3ff830547f2c9edd3a8462b40',1,'Gui::QuantitySpinBox']]],
+  ['autonormalize_25',['autoNormalize',['../d6/d3e/classGui_1_1QuantitySpinBox.html#aa3dc7dd637b099c92a69c106d443cf60',1,'Gui::QuantitySpinBox']]],
+  ['axis_26',['Axis',['../dc/d4b/classGui_1_1PropertyEditor_1_1PropertyRotationItem.html#a145eda158edcaafbfa2a31f7f78f1ad9',1,'Gui::PropertyEditor::PropertyRotationItem::Axis'],['../d2/dbb/classGui_1_1PropertyEditor_1_1PropertyPlacementItem.html#a1e5d5d6dd770d04da68cf4127fab7f53',1,'Gui::PropertyEditor::PropertyPlacementItem::Axis']]]
 ];

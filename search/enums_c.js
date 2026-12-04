@@ -1,7 +1,29 @@
 var searchData=
 [
-  ['nodetype_0',['NodeType',['../d4/d91/classGui_1_1Dialog_1_1CommandNode.html#a1df66a97527fd354411c536bb300d486',1,'Gui::Dialog::CommandNode::NodeType()'],['../dc/d1c/namespacee57.html#ac3fbb0958b358e3321b803df1a5aef35',1,'e57::NodeType()'],['../df/db2/namespaceClipperLib.html#a31e9eef1fdd14cee54118420090b61d3',1,'ClipperLib::NodeType()']]],
-  ['number_1',['Number',['../d7/d1b/classGui_1_1ExpressionSpinBox.html#a5f1de6e837b7a8a869479f5979f4f98c',1,'Gui::ExpressionSpinBox::Number()'],['../d9/d86/namespaceMeshCore_1_1Ply.html#a7dfa63c7e7110f1707371dbd2b8a9c0e',1,'MeshCore::Ply::Number()']]],
-  ['numberformat_2',['NumberFormat',['../d9/d33/structBase_1_1QuantityFormat.html#a641a7fc3213507b6257321a9be37c679',1,'Base::QuantityFormat']]],
-  ['numberoption_3',['NumberOption',['../d9/d33/structBase_1_1QuantityFormat.html#a392dcaf9aaa0a04b3e255505528929ec',1,'Base::QuantityFormat']]]
+  ['macrotype_0',['MacroType',['../d8/dc6/classGui_1_1MacroManager.html#a267c888ef5bec81aa9138f2f44100d00',1,'Gui::MacroManager']]],
+  ['makesolid_1',['MakeSolid',['../d2/db9/namespacePart.html#a6235ad95b0bd3cde836fd97d11e18287',1,'Part']]],
+  ['mapelement_2',['MapElement',['../d2/db9/namespacePart.html#a5ccfdc693f438106a295586b48ea490a',1,'Part']]],
+  ['mappingstatus_3',['MappingStatus',['../d2/db9/namespacePart.html#a45a2076001a0be592d8b5d3ef737b6c2',1,'Part']]],
+  ['markertype_4',['MarkerType',['../df/d93/classSoMarkerSet.html#ac86150a74fbb60927ccc5658fed5bfce',1,'SoMarkerSet']]],
+  ['masks_5',['masks',['../d9/d72/classSoLazyElement.html#a76a4331b209ef2019f08835ad09001c2',1,'SoLazyElement']]],
+  ['matchpath_6',['MatchPath',['../d1/d24/classzipios_1_1FileCollection.html#ac2ae53e80b3aa8fc58a80b3cc6fd8248',1,'zipios::FileCollection::MatchPath'],['../dc/dc2/classFileCollection.html#ac2ae53e80b3aa8fc58a80b3cc6fd8248',1,'FileCollection::MatchPath']]],
+  ['materialtype_7',['MaterialType',['../da/d47/classApp_1_1Material.html#a33be553596ff2e5db8a5ffa31931c241',1,'App::Material']]],
+  ['maturity_8',['Maturity',['../d3/da9/structBase.html#a55e0e86cddf4a30e59140e399a810825',1,'Base']]],
+  ['measureelementtype_9',['MeasureElementType',['../dd/dc2/namespaceApp.html#a38bfb62ae70724872155a8c3e2273a95',1,'App']]],
+  ['measurementcase_10',['MeasurementCase',['../de/d69/classMeasure_1_1MeasureAngle.html#a3515d5a45e291905fc76b56ccfe07114',1,'Measure::MeasureAngle']]],
+  ['measuretype_11',['MeasureType',['../d5/d7d/namespaceMeasure.html#a9573208a30590f78e3771a95b03e937d',1,'Measure']]],
+  ['memoryrepresentation_12',['MemoryRepresentation',['../dc/d1c/namespacee57.html#abf0661da085629da1f08b58d79714b34',1,'e57']]],
+  ['messageoption_13',['MessageOption',['../dd/dc2/namespaceApp.html#a38feec3889bb7badd69dbf4e56f02a06',1,'App']]],
+  ['method_14',['Method',['../de/dba/classMeshPart_1_1Mesher.html#ab0679c7e6efaf84ae0aa3fdb8c796424',1,'MeshPart::Mesher']]],
+  ['migrationtype_15',['MigrationType',['../d7/d36/classPart_1_1GeometryMigrationExtension.html#ac9dfc73f9064440e0a9d4b85605af489',1,'Part::GeometryMigrationExtension']]],
+  ['missingdirectorybehavior_16',['MissingDirectoryBehavior',['../d2/deb/classApp_1_1ApplicationDirectories.html#a385280f8900f2caedfb6194194cc50e3',1,'App::ApplicationDirectories']]],
+  ['mode_17',['Mode',['../da/d5b/classe57_1_1CheckedFile.html#af0207dc179c27f189dd4ef88bb497754',1,'e57::CheckedFile::Mode'],['../d3/de4/classGui_1_1FileChooser.html#a2f030e3443b72006fa5ef3e81f3e478a',1,'Gui::FileChooser::Mode'],['../dd/de1/classPartDesign_1_1Transformed.html#a602cce7bbafb63b6cc57c1bcb1ebfd59',1,'PartDesign::Transformed::Mode'],['../d7/d0a/classPartDesignGui_1_1TaskExtrudeParameters.html#afe62496e1343f97632679c713b9955b1',1,'PartDesignGui::TaskExtrudeParameters::Mode'],['../de/d8f/classPartDesignGui_1_1TaskRevolutionParameters.html#a3601785f9c5097e58c23692a5ab54e24',1,'PartDesignGui::TaskRevolutionParameters::Mode'],['../d3/d98/classSketcher_1_1PythonConverter.html#afb58ae10197e32342cd0600e0dc3f9b8',1,'Sketcher::PythonConverter::Mode'],['../d5/dd5/classTechDraw_1_1CenterLine.html#a3986b286b5c062aa4a49083f5ffdeec9',1,'TechDraw::CenterLine::Mode']]],
+  ['modeledit_18',['ModelEdit',['../d7/dd4/classMaterials_1_1Material.html#af7d89c3abe4a8d9046067b2959c46634',1,'Materials::Material']]],
+  ['modelfilter_19',['ModelFilter',['../d5/d4d/namespaceMaterials.html#a79ad31da628726afd7cbe6d11d42872d',1,'Materials']]],
+  ['modeltype_20',['ModelType',['../d9/d80/classMaterials_1_1Model.html#afe725ec4664ff38082f3b633dc30b535',1,'Materials::Model']]],
+  ['modes_21',['Modes',['../d4/d8e/classGui_1_1SoSkipBoundingGroup.html#a3458e66a336fe9241575ecceb5670211',1,'Gui::SoSkipBoundingGroup']]],
+  ['motiontype_22',['MotionType',['../d5/d7f/namespaceAdaptivePath.html#a4312e82e30aab678d37f6cd6a038cf30',1,'AdaptivePath::MotionType'],['../db/da5/namespaceCAMSimulator.html#a159def0bd193423e59fc1b930b104cd0',1,'CAMSimulator::MotionType']]],
+  ['msgsource_23',['MsgSource',['../d5/d50/classGui_1_1SelectionChanges.html#ae3255d7021f777cda30fd5514d27fcef',1,'Gui::SelectionChanges']]],
+  ['msgtype_24',['MsgType',['../d5/d50/classGui_1_1SelectionChanges.html#ae5ca6abb647d3e9867412f627a16cd2e',1,'Gui::SelectionChanges']]],
+  ['mtype_25',['MType',['../db/dc6/classSMESH__MesherHelper.html#a80e1b5fff56e1782d30d815306832c99',1,'SMESH_MesherHelper']]]
 ];
