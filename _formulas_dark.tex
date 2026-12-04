@@ -1,0 +1,87 @@
+\documentclass{article}
+\usepackage{iftex}
+\usepackage{ifthen}
+\usepackage{epsfig}
+\usepackage[utf8]{inputenc}
+\usepackage{xcolor}
+\color{white}
+\pagecolor{black}
+% Packages requested by user
+\usepackage{amsmath}
+
+\ifPDFTeX
+\usepackage{newunicodechar}
+  \makeatletter
+    \def\doxynewunicodechar#1#2{%
+    \@tempswafalse
+    \edef\nuc@tempa{\detokenize{#1}}%
+    \if\relax\nuc@tempa\relax
+      \nuc@emptyargerr
+    \else
+      \edef\@tempb{\expandafter\@car\nuc@tempa\@nil}%
+      \nuc@check
+      \if@tempswa
+        \@namedef{u8:\nuc@tempa}{#2}%
+      \fi
+    \fi
+  }
+  \makeatother
+  \doxynewunicodechar{⁻}{${}^{-}$}% Superscript minus
+  \doxynewunicodechar{²}{${}^{2}$}% Superscript two
+  \doxynewunicodechar{³}{${}^{3}$}% Superscript three
+
+\fi
+\pagestyle{empty}
+\begin{document}
+$ \mathcal{O}(N) $
+\pagebreak
+
+$N$
+\pagebreak
+
+$ E = \Delta \mathbf{x}^T \mathbf{L} \mathbf{L}^T \Delta \mathbf{x} $
+\pagebreak
+
+$\mathbf{L}$
+\pagebreak
+
+$E$
+\pagebreak
+
+$\mathbf{L} = \mathrm{diag}\left( \begin{bmatrix} 1 & 1 & 1 & 0.01 & 0.01 & 0.01 \end{bmatrix} \right) $
+\pagebreak
+
+$ E $
+\pagebreak
+
+$ [0 , \pi] $
+\pagebreak
+
+$ _a^{b1} R  $
+\pagebreak
+
+$ _a^{b2} R $
+\pagebreak
+
+$ \pi $
+\pagebreak
+
+$m \times n$
+\pagebreak
+
+$ m \geq n $
+\pagebreak
+
+$n$
+\pagebreak
+
+$m \times m$
+\pagebreak
+
+$n \times n$
+\pagebreak
+
+$m$
+\pagebreak
+
+\end{document}

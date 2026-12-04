@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['documenting_20freecad_27s_20code_0',['Documenting FreeCAD&apos;s code',['../d2/dd1/doctips.html',1,'']]]
+  ['based_20log_20helpers_0',['Tag based log helpers',['../d6/d3b/LogLevelPage.html',1,'']]],
+  ['building_20this_20source_20documentation_1',['Building this source documentation',['../d1/d18/makingdocs.html',1,'']]]
 ];

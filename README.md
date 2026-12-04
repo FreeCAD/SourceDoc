@@ -23,4 +23,4 @@ git push
 
 3. Then go to your fork and make a Pull Request
 
-Documentation at https://wiki.freecadweb.org/index.php?title=Source_documentation
+Documentation at https://wiki.freecad.org/Source_documentation

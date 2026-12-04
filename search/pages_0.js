@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['building_20this_20source_20documentation_0',['Building this source documentation',['../d1/d18/makingdocs.html',1,'']]]
+  ['and_20quantity_20input_0',['Localized numeric and quantity input',['../d7/dc2/localizednumericinput.html',1,'']]],
+  ['async_20recompute_20threading_20rules_1',['Async recompute threading rules',['../d9/d3c/asyncrecompute.html',1,'']]]
 ];

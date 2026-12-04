@@ -1,17 +1,19 @@
 var indexSectionsWithContent =
 {
-  0: "3:_abcdefghijklmnopqrstuvwxyz~",
+  0: "013:_abcdefghijklmnopqrstuvwxyz~",
   1: "_abcdefghijklmnopqrstuvwxyz",
-  2: "abcdefghijklmnopqrstuvwxz",
-  3: "abcdefghijklmnopqrstuvwxyz~",
-  4: "abcdefghijklmnopqrstuvwxyz",
-  5: "abcdefghijklmnoprstuvx",
-  6: "abcdefghijlmnopqrstuvw",
-  7: "abcdefghijklmnopqrstuvwxyz",
-  8: "abcdefghilmnopqrstuvxyz",
-  9: ":abcdefgilmnoprstuvw",
-  10: "3abcdefghiklmoprstuwz",
-  11: "bdfgmpt"
+  2: "01abcdefghijklmnopqrstuvwxz",
+  3: "p",
+  4: "abcdefghijklmnopqrstuvwxyz~",
+  5: "abcdefghijklmnopqrstuvwxyz",
+  6: "abcdefghijklmnopqrstuvwxy",
+  7: "abcdefghijklmnopqrstuvwy",
+  8: "abcdefghijklmnopqrstuvwxyz",
+  9: "abcdefghilmnopqrstuvxyz",
+  10: ":abcdefgijlmnopqrstuvw",
+  11: "3abcdefghiklmnoprstuvwz",
+  12: "abcdefghilmnpqrst",
+  13: "hpt"
 };
 
 var indexSectionNames =
@@ -19,15 +21,17 @@ var indexSectionNames =
   0: "all",
   1: "classes",
   2: "namespaces",
-  3: "functions",
-  4: "variables",
-  5: "typedefs",
-  6: "enums",
-  7: "enumvalues",
-  8: "properties",
-  9: "related",
-  10: "groups",
-  11: "pages"
+  3: "files",
+  4: "functions",
+  5: "variables",
+  6: "typedefs",
+  7: "enums",
+  8: "enumvalues",
+  9: "properties",
+  10: "related",
+  11: "groups",
+  12: "pages",
+  13: "concepts"
 };
 
 var indexSectionLabels =
@@ -35,14 +39,16 @@ var indexSectionLabels =
   0: "All",
   1: "Classes",
   2: "Namespaces",
-  3: "Functions",
-  4: "Variables",
-  5: "Typedefs",
-  6: "Enumerations",
-  7: "Enumerator",
-  8: "Properties",
-  9: "Friends",
-  10: "Modules",
-  11: "Pages"
+  3: "Files",
+  4: "Functions",
+  5: "Variables",
+  6: "Typedefs",
+  7: "Enumerations",
+  8: "Enumerator",
+  9: "Properties",
+  10: "Friends",
+  11: "Modules",
+  12: "Pages",
+  13: "Concepts"
 };
 
