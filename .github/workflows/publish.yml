@@ -1,0 +1,122 @@
+# SPDX-License-Identifier: LGPL-2.1-or-later
+
+name: Publish source documentation
+
+on:
+  schedule:
+    - cron: "0 0 * * 3" # Same time as the FreeCAD weekly build
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: read
+    outputs:
+      commit: ${{ steps.source.outputs.commit }}
+    env:
+      BUILD_DIR: build/release
+      SITE_DIR: build/release/doc/SourceDocu/html
+      MAX_SITE_BYTES: 1000000000 # GitHub Pages limit
+
+    steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a # v2.22.4
+        with:
+          egress-policy: audit
+
+      - name: Checkout FreeCAD
+        id: source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: FreeCAD/FreeCAD
+          ref: main
+          submodules: recursive
+          persist-credentials: false
+
+      - name: Set up pixi
+        uses: prefix-dev/setup-pixi@ad1da6449d9e506fd127fd67ab2d054a769f6a94 # v0.11.2
+        with:
+          pixi-version: v0.82.1
+          cache: false
+          locked: true
+
+      - name: Download the Coin tag file
+        run: |
+          mkdir -p "$BUILD_DIR/src/Doc"
+          curl -fsSL --retry 3 --remove-on-error -o "$BUILD_DIR/src/Doc/Coin.tag" \
+            https://www.coin3d.org/coin/Coin.tag \
+            || echo "::warning::Coin.tag is unavailable, so Coin types will not be linked"
+
+      # Configuring also generates the Python binding sources, so no compilation is needed.
+      - name: Configure
+        run: pixi run configure-release
+
+      - name: Build documentation
+        run: |
+          pixi run cmake --build "$BUILD_DIR" --target WebDoc > doxygen.log 2>&1 \
+            || { tail -n 100 doxygen.log; exit 1; }
+
+      - name: Check site size
+        run: |
+          site_bytes=$(du -sb --apparent-size "$SITE_DIR" | cut -f1)
+          echo "Site size: $((site_bytes / 1000000)) MB" | tee -a "$GITHUB_STEP_SUMMARY"
+          if (( site_bytes > MAX_SITE_BYTES )); then
+            echo "::error::The site is $site_bytes bytes, over the GitHub Pages limit"
+            exit 1
+          fi
+
+      - name: Upload site
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: ${{ env.SITE_DIR }}
+
+  deploy:
+    name: Deploy
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  # GitHub disables schedules in repositories with no activity for 60 days.
+  record:
+    name: Record published version
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      FREECAD_COMMIT: ${{ needs.build.outputs.commit }}
+      RECORD_URL: repos/${{ github.repository }}/contents/last-published.txt
+
+    steps:
+      - name: Update last-published.txt
+        run: |
+          previous_blob=$(gh api "$RECORD_URL" --jq .sha)
+          content=$(printf '%s %s\n' "$(date -u +%F)" "$FREECAD_COMMIT" | base64 -w0)
+          gh api --method PUT "$RECORD_URL" --silent \
+            -f message="Published documentation for FreeCAD ${FREECAD_COMMIT:0:10}" \
+            -f sha="$previous_blob" \
+            -f content="$content"
