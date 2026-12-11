@@ -1,26 +1,19 @@
 This is the source documentation of FreeCAD. Read it online at https://freecad.github.io/SourceDoc/
 
-#### To regenerate it and submit a PR here
+#### How it is published
 
-1. Fork this repo
+The [publish workflow](.github/workflows/publish.yml) builds the documentation from FreeCAD's `main`
+branch every Wednesday and deploys it to GitHub Pages. To publish at any other time, run the workflow
+from the Actions tab.
 
-2. On your machine:
+#### To build it locally
+
+In a [FreeCAD](https://github.com/FreeCAD/FreeCAD) checkout:
 ```
-git clone https://github.com/FreeCAD/FreeCAD
-cd FreeCAD
-mkdir build
-cd build
-mkdir -p doc/SourceDocu/html
-cd doc/SourceDocu/html
-git clone your-fork-url
-cd ../../..
-cmake -DBUILD_QT5=ON -DPYTHON_EXECUTABLE=/usr/bin/python3 ..
-make WebDoc
-cd doc/SourceDocu/html
-git commit
-git push
+pixi run configure-release
+pixi run cmake --build build/release --target WebDoc
 ```
 
-3. Then go to your fork and make a Pull Request
+The result is in `build/release/doc/SourceDocu/html`.
 
 Documentation at https://wiki.freecad.org/Source_documentation
